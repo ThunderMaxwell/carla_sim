@@ -1,0 +1,6 @@
+uint32 relative_time_ms
+geometry_msgs/Point position
+float64 orientation
+geometry_msgs/Vector3 velocity
+geometry_msgs/Vector3 acceleration
+float32 confidence

@@ -1,0 +1,3 @@
+std_msgs/Header header
+uint64 observe_timestamp
+DynamicObject[] dynamic_objects
